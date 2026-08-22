@@ -1,342 +1,527 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="./styles/style.css">
-    <meta name="description" content="Portfólio de Ariel Rodrigues, desenvolvedor Full Stack com foco em Front-end, APIs e automações.">
-    <meta name="keywords" content="Desenvolvedor Full Stack, Portfólio, HTML, CSS, JavaScript, Python">
-    <meta name="author" content="Ariel Rodrigues">
-    <title>Ariel Portfólio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ariel Rodrigues — Desenvolvedor Full Stack</title>
+<meta name="description" content="Portfólio de Ariel Rodrigues, Desenvolvedor Full Stack. Sistemas, APIs, automações e aplicações em tempo real com Python, Flask e JavaScript.">
+<meta name="keywords" content="Desenvolvedor Full Stack, Portfólio, HTML, CSS, JavaScript, Python, Flask, APIs">
+<meta name="author" content="Ariel Rodrigues">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="./styles/style.css">
 </head>
-
 <body>
 
-<section id="home" class="Inicio">
-  <div class="inicio-content">
-    <div class="textos">
-      <h2>Olá, eu sou <span>Ariel Rodrigues</span></h2>
-      <p>Desenvolvedor Full Stack em Formação.🚀</p>
-      <a href="#projetos" class="btn">Ver Projetos</a>
+<a href="#home" class="skip-link">Pular para o conteúdo</a>
+
+<!-- ================= HEADER / NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner">
+    <a href="#home" class="logo">Ariel<span>.dev</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">Início</a>
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#stack" class="nav-link">Stack</a>
+      <a href="#projetos-destaque" class="nav-link">Projetos</a>
+      <a href="#experiencia" class="nav-link">Experiência</a>
+      <a href="#cursos" class="nav-link">Formação</a>
+      <a href="#avaliacoes" class="nav-link">Feedbacks</a>
+      <a href="#contato" class="nav-link">Contato</a>
+    </nav>
+
+    <a href="#contato" class="btn btn-sm nav-cta">Vamos conversar</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">// 01 — início</p>
+      <h1>Olá, eu sou <span class="highlight">Ariel Rodrigues</span></h1>
+      <p class="hero-role">Desenvolvedor Full Stack</p>
+      <p class="hero-desc">
+        Desenvolvo aplicações e sistemas unindo Front-end, Back-end e dados —
+        de APIs e automações a interfaces em tempo real — transformando
+        problemas reais em software funcional.
+      </p>
+
+      <div class="hero-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">APIs REST</span>
+        <span class="tag">WebSockets</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="#projetos-destaque" class="btn btn-primary">Ver projetos</a>
+        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+      </div>
     </div>
-    <div class="imagem">
-      <img src="./images/templat_dev_Ariel.png" alt="Ariel DEV">
+
+    <div class="hero-visual">
+      <div class="hero-status">
+        <span class="status-dot"></span> Disponível para novos projetos
+      </div>
+      <div class="imagem">
+        <img src="./images/templat_dev_Ariel.png" alt="Foto de Ariel Rodrigues, Desenvolvedor Full Stack">
+      </div>
     </div>
   </div>
+
+  <a href="#sobre" class="scroll-cue" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></a>
 </section>
 
-<section id="sobre" class="Sobre">
-    <div class="sobre-content">
-        <h2>Sobre mim</h2>
-        <p>Me chamo Ariel Rodrigues, desenvolvedor Full Stack em formação.
-        Tenho grande apreço por criar soluções eficientes e interfaces intuitivas, 
-        e estou sempre em busca de aprender novas tecnologias e melhorar minhas habilidades.</p>
-    </div>
-    <div class="skills">
-        <h3> habilidades</h3>
-       <ul>
-          <li>Desenvolvimento Front-end (HTML, CSS, JavaScript)</li>
-          <li>Desenvolvimento Back-end com Python e Flask</li>
-          <li>Criação e manutenção de APIs REST</li>
-          <li>Modelagem e uso de bancos de dados (PostgreSQL, SQLite)</li>
-          <li>Desenvolvimento de aplicações desktop (Kivy, Tkinter)</li>
-          <li>Atendimento e suporte técnico a usuários</li>
-          <li>Diagnóstico e resolução de problemas em sistemas</li>
-        </ul>
-    </div>
-
-</section>
-
-<section id="projetos" class="Projetos">
-  <div class="projetos-content">
-    <h2>Projetos</h2>
-    <div class="projetos-grid">
-        <!-- CARD 1 -->
-      <div class="projeto-card">
-        <img src="./images/syschaga.png" alt="SysChaga">
-        <h3>SysChaga</h3>
-
-        <p>
-          Sistema de gestão para mercado, com controle de vendas,
-          dashboards administrativos e geração de códigos de barras.
-          Desenvolvido e testado para ambiente de produção
-          com foco em escalabilidade.
-        </p>
-
-        <span class="badge-privado">
-          🔒 Projeto privado • Em produção
-        </span>
-      </div>
-
-     <!-- CARD 2 -->
-      <div class="projeto-card">
-        <img src="./images/chagaflask.png" alt="SysChaga">
-        <h3>ChagaFlask</h3>
-
-        <p>
-          Sistema de controle de estoque desenvolvido com Flask,
-          permitindo cadastro, atualização e gerenciamento de produtos,
-          com foco em organização, segurança e uso em ambiente real
-          de produção.
-        </p>
-
-        <span class="badge-privado">
-          🔒 Projeto privado • Em produção
-        </span>
-      </div>
-
-       <!-- CARD 3 -->
-      <div class="projeto-card">
-        <img src="./images/chagaadm.png" alt="ChagaAdmin">
-        <h3>ChagaAdmin</h3>
-        <p>Gerenciador de estoque, possuindo versões Windows, Android e Web utilizando APis.</p>
-        <a href="https://github.com/ArielR0/ChagaStore_admin" class="btn">Ver Projeto</a>
-      </div>
-
-      <!-- CARD 4 -->
-      <div class="projeto-card">
-        <img src="./images/TechStore.png" alt="TechStore">
-        <h3>TechStore</h3>
-        <p>Web loja, visando demonstrar conhecimento Front-end.</p>
-        <a href="https://tech-storage-psi.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-     
-       <!-- CARD 5 -->
-      <div class="projeto-card">
-        <img src="./images/Costum.png" alt="FabCustoms">
-        <h3>FabCustoms</h3>
-        <p>Mini Projeto Front-end, visual de loja de Customizações.</p>
-        <a href="https://ccostum.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-
-      <div class="projeto-card">
-        <img src="./images/automotivo.png" alt="Detalhamento automotivo">
-        <h3>Detalhamento automotivo</h3>
-        <p>Landing page criada para demonstrar dominio em desenvolvimento web.</p>
-        <a href="https://premium-auto-detailing.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-
-       <!-- CARD 6 -->
-      <div class="projeto-card">
-        <img src="./images/Ranchos burger.png" alt="Rancho's Burger">
-        <h3>Rancho's Burger</h3>
-        <p>Cardapio Web, Demonstração para Restaurantes!.</p>
-        <a href="https://cardapio-alpha-seven.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-
-       <!-- CARD 7 -->
-      <div class="projeto-card">
-        <img src="./images/fundo.png" alt="Destroyer Space">
-        <h3>Destroyer Space</h3>
-        <p>Jogo Arcade, um dos primeiros projetos em Python, me ajudando a avançar na linguagem.</p>
-        <a href="https://github.com/ArielR0/Destroyer-space" class="btn">Ver Projeto</a>
-      </div>
-
-       <div class="projeto-card">
-        <img src="./images/Mario.png" alt="Game Mario web">
-        <h3>Mario game web</h3>
-        <p>Projeto desenvolvido como recurso didático para as aulas de Desenvolvimento Web do 2º ano do Ensino Médio.</p>
-        <a href="https://mario-game-web.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-
-          <!-- CARD 8 -->
-      <div class="projeto-card">
-        <img src="./images/nike by ariel.png" alt="landing page da Nike">
-        <h3>Nike by Ariel</h3>
-        <p>Landing Page, nike by Ariel, uma das marcas mais famosas do mundo.</p>
-        <a href="https://nike-by-ariel.vercel.app/" class="btn">Ver Projeto</a>
-      </div>
-
-      
-      <div class="projeto-card">
-        <img src="./images/atm.png" alt="Automação de Dados">
-        <h3>Automação</h3>
-        <p>Automação para facilitar o preenchimento de Dados em Formulários, planilhas, etc...</p>
-        <a href="https://github.com/ArielR0/ATM_Python" class="btn">Ver Projeto</a>
-      </div>
-
-      <div class="projeto-card">
-        <img src="./images/ilus.png" alt="Bot Contábil">
-        <h3>BOT de Contábilidade</h3>
-        <p>Feito para auxíliar, administrar e controlar gastos, criado para funcionar com o APP Telegram.</p>
-        <a href="https://github.com/ArielR0/MeubotContabil" class="btn">Ver Projeto</a>
-      </div>
-
-    </div>
+<!-- ================= SOBRE ================= -->
+<section id="sobre" class="sobre">
+  <div class="section-head">
+    <p class="eyebrow">// 02 — sobre mim</p>
+    <h2>Trajetória & atuação</h2>
   </div>
-</section>
 
-  <section class="tecnologias">
-    <h2>Tecnologias que utilizo</h2>
-    <p class="tech-desc">
-      Ferramentas e linguagens que utilizo no desenvolvimento de projetos.
-    </p>
+  <div class="sobre-grid">
+    <div class="sobre-text">
+      <p>
+        Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente no
+        5º semestre, e construo projetos que vão do Front-end ao Back-end:
+        sistemas de gestão, automações, APIs e aplicações com comunicação em
+        tempo real.
+      </p>
+      <p>
+        Também tenho experiência prática com suporte técnico — diagnosticar e
+        resolver problemas em sistemas no dia a dia — o que trouxe para o
+        desenvolvimento um olhar mais atento a estabilidade, usabilidade e
+        necessidades reais de quem usa o que eu construo.
+      </p>
+      <p>
+        Busco evolução constante como desenvolvedor Full Stack, aprofundando
+        tanto a criação de interfaces quanto a arquitetura por trás delas.
+      </p>
+    </div>
 
-    <div class="tech-grid">
-
-      <div class="tech-card">
-        <i class="fa-brands fa-html5"></i>
-        <h3>HTML</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="95%"></div>
-        </div>
-      </div>
-
-      <div class="tech-card">
-        <i class="fa-brands fa-css3-alt"></i>
-        <h3>CSS</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="90%"></div>
-        </div>
-      </div>
-
-      <div class="tech-card">
-        <i class="fa-brands fa-js"></i>
-        <h3>JavaScript</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="65%"></div>
-        </div>
-      </div>
-
-      <div class="tech-card">
-        <i class="fa-brands fa-python"></i>
-        <h3>Python</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="80%"></div>
-        </div>
-      </div>
-
-      <div class="tech-card">
-        <i class="fa-solid fa-flask"></i>
-        <h3>Flask</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="75%"></div>
-        </div>
-      </div>
-
-      <div class="tech-card">
+    <div class="sobre-areas">
+      <div class="area-card">
         <i class="fa-solid fa-code"></i>
-        <h3>Flask / APIs REST</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="80%"></div>
-        </div>
+        <h3>Desenvolvimento Web</h3>
       </div>
-
-      <div class="tech-card">
+      <div class="area-card">
+        <i class="fa-solid fa-layer-group"></i>
+        <h3>Sistemas Full Stack</h3>
+      </div>
+      <div class="area-card">
+        <i class="fa-solid fa-plug"></i>
+        <h3>APIs & Back-end</h3>
+      </div>
+      <div class="area-card">
+        <i class="fa-solid fa-gears"></i>
+        <h3>Automações</h3>
+      </div>
+      <div class="area-card">
         <i class="fa-solid fa-database"></i>
-        <h3>PostgreSQL</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="70%"></div>
+        <h3>Banco de Dados</h3>
+      </div>
+      <div class="area-card">
+        <i class="fa-solid fa-bolt"></i>
+        <h3>Aplicações em tempo real</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STACK TÉCNICA ================= -->
+<section id="stack" class="stack">
+  <div class="section-head">
+    <p class="eyebrow">// 03 — stack técnica</p>
+    <h2>Tecnologias que utilizo</h2>
+    <p class="section-sub">Ferramentas que uso de verdade na hora de tirar um projeto do papel.</p>
+  </div>
+
+  <div class="stack-grid">
+
+    <div class="stack-col">
+      <div class="stack-col-head">
+        <i class="fa-solid fa-display"></i>
+        <div>
+          <h3>Front-end</h3>
+          <p>Interfaces e experiência do usuário</p>
         </div>
       </div>
-      
-      <div class="tech-card">
-        <i class="fa-brands fa-git-alt"></i>
-        <h3>Git & GitHub</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="75%"></div>
+      <div class="stack-chips">
+        <span class="stack-chip"><i class="fa-brands fa-html5"></i> HTML</span>
+        <span class="stack-chip"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+        <span class="stack-chip"><i class="fa-brands fa-js"></i> JavaScript</span>
+      </div>
+    </div>
+
+    <div class="stack-col">
+      <div class="stack-col-head">
+        <i class="fa-solid fa-server"></i>
+        <div>
+          <h3>Back-end</h3>
+          <p>Lógica, dados e comunicação em tempo real</p>
+        </div>
+      </div>
+      <div class="stack-chips">
+        <span class="stack-chip"><i class="fa-brands fa-python"></i> Python</span>
+        <span class="stack-chip"><i class="fa-solid fa-flask"></i> Flask</span>
+        <span class="stack-chip"><i class="fa-solid fa-plug"></i> APIs REST</span>
+        <span class="stack-chip"><i class="fa-solid fa-bolt"></i> Flask-SocketIO</span>
+        <span class="stack-chip"><i class="fa-solid fa-tower-broadcast"></i> WebSockets</span>
+      </div>
+    </div>
+
+    <div class="stack-col">
+      <div class="stack-col-head">
+        <i class="fa-solid fa-database"></i>
+        <div>
+          <h3>Banco de Dados</h3>
+          <p>Modelagem e persistência de dados</p>
+        </div>
+      </div>
+      <div class="stack-chips">
+        <span class="stack-chip"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+        <span class="stack-chip"><i class="fa-solid fa-layer-group"></i> SQLite</span>
+      </div>
+    </div>
+
+    <div class="stack-col">
+      <div class="stack-col-head">
+        <i class="fa-solid fa-toolbox"></i>
+        <div>
+          <h3>Ferramentas</h3>
+          <p>Versionamento, ambiente e apps desktop</p>
+        </div>
+      </div>
+      <div class="stack-chips">
+        <span class="stack-chip"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+        <span class="stack-chip"><i class="fa-brands fa-docker"></i> Docker</span>
+        <span class="stack-chip"><i class="fa-brands fa-linux"></i> Linux / Ubuntu</span>
+        <span class="stack-chip"><i class="fa-solid fa-window-restore"></i> Tkinter</span>
+        <span class="stack-chip"><i class="fa-solid fa-mobile-screen"></i> Kivy</span>
+        <span class="stack-chip"><i class="fa-solid fa-gamepad"></i> Pygame</span>
+        <span class="stack-chip"><i class="fa-solid fa-file-excel"></i> OpenPyXL</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PROJETOS EM DESTAQUE ================= -->
+<section id="projetos-destaque" class="destaques">
+  <div class="section-head">
+    <p class="eyebrow">// 04 — projetos em destaque</p>
+    <h2>Projetos em destaque</h2>
+    <p class="section-sub">Os projetos que melhor representam o que eu construo.</p>
+  </div>
+
+  <div class="destaques-list">
+
+    <!-- NeuralMind -->
+    <article class="destaque-card destaque-neural">
+      <div class="destaque-visual">
+        <img src="./images/neuralmind.png" alt="Captura de tela do NeuralMind">
+      </div>
+      <div class="destaque-body">
+        <span class="destaque-tag">IA local & distribuída</span>
+        <h3>NeuralMind</h3>
+        <p>
+          IA local construída por mim, com o <strong>Ollama</strong> como
+          modelo base, programada para atuar em rede distribuída: cada
+          participante conectado funciona como um <strong>Nó Neural</strong>,
+          enquanto uma área de controle central — o <strong>Mestre
+          Neural</strong> — coordena o processamento e a comunicação entre
+          eles em tempo real, formando a rede neural distribuída.
+        </p>
+        <p class="destaque-nota">
+          É uma IA real, local e distribuída — não um sistema com consciência: o
+          Mestre Neural e os Nós Neurais formam uma arquitetura de processamento
+          em rede, com fins de estudo e demonstração de conceitos de IA distribuída.
+        </p>
+        <ul class="destaque-highlights">
+          <li>IA local rodando com Ollama, sem depender de serviços externos</li>
+          <li>Arquitetura distribuída: Nós Neurais coordenados por um Mestre Neural</li>
+          <li>Comunicação e processamento em tempo real entre os nós</li>
+          <li>Integração completa entre Front-end e Back-end</li>
+        </ul>
+        <div class="destaque-techs">
+          <span>Ollama</span><span>Python</span><span>Flask</span><span>Flask-SocketIO</span>
+          <span>WebSockets</span><span>SQLite</span><span>JavaScript</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- EcoTI -->
+    <article class="destaque-card destaque-eco">
+      <div class="destaque-visual">
+        <img src="./images/EcoTI.png" alt="Captura de tela do site EcoTI">
+      </div>
+      <div class="destaque-body">
+        <span class="destaque-tag">Tecnologia & sustentabilidade</span>
+        <h3>EcoTI</h3>
+        <p>
+          Projeto que usa tecnologia como ferramenta de conscientização sobre
+          o descarte responsável de lixo eletrônico (e-waste) e o impacto
+          ambiental gerado pelo consumo de tecnologia.
+        </p>
+        <ul class="destaque-highlights">
+          <li>Conscientização sobre descarte responsável de e-waste</li>
+          <li>Tecnologia aplicada a um problema ambiental real</li>
+        </ul>
+        <div class="destaque-techs">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <a href="https://eco-ti.vercel.app/" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Projeto
+        </a>
+      </div>
+    </article>
+
+    <!-- SysChaga -->
+    <article class="destaque-card">
+      <div class="destaque-visual">
+        <img src="./images/syschaga.png" alt="Painel do sistema SysChaga">
+      </div>
+      <div class="destaque-body">
+        <span class="destaque-tag privado"><i class="fa-solid fa-lock"></i> Projeto privado • Em produção</span>
+        <h3>SysChaga</h3>
+        <p>
+          Sistema de gestão para mercado, com controle de vendas, dashboards
+          administrativos e geração de códigos de barras. Desenvolvido e
+          utilizado em ambiente real, com foco em organização e
+          escalabilidade.
+        </p>
+        <div class="destaque-techs">
+          <span>Python</span><span>Flask</span><span>PostgreSQL</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ChagaFlask -->
+    <article class="destaque-card">
+      <div class="destaque-visual">
+        <img src="./images/chagaflask.png" alt="Interface do sistema ChagaFlask">
+      </div>
+      <div class="destaque-body">
+        <span class="destaque-tag privado"><i class="fa-solid fa-lock"></i> Projeto privado • Em produção</span>
+        <h3>ChagaFlask</h3>
+        <p>
+          Sistema de controle de estoque construído com Flask, com cadastro,
+          atualização e gerenciamento de produtos — focado em organização,
+          segurança e uso real em produção.
+        </p>
+        <div class="destaque-techs">
+          <span>Python</span><span>Flask</span><span>Back-end</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- ChagaAdmin -->
+    <article class="destaque-card">
+      <div class="destaque-visual">
+        <img src="./images/chagaadm.png" alt="Aplicação ChagaAdmin">
+      </div>
+      <div class="destaque-body">
+        <span class="destaque-tag">Multiplataforma</span>
+        <h3>ChagaAdmin</h3>
+        <p>
+          Gerenciador de estoque com versões Windows, Android e Web,
+          integradas por meio de APIs.
+        </p>
+        <div class="destaque-techs">
+          <span>APIs</span><span>Windows</span><span>Android</span><span>Web</span>
+        </div>
+        <a href="https://github.com/ArielR0/ChagaStore_admin" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github"></i> Ver no GitHub
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+  <!-- ================= TODOS OS PROJETOS ================= -->
+  <section id="projetos" class="projetos">
+    <div class="section-head">
+      <p class="eyebrow">// 05 — todos os projetos</p>
+      <h2>Mais projetos</h2>
+    </div>
+
+    <div class="projetos-categoria">
+      <div class="categoria-head">
+        <h3 class="categoria-titulo">Front-end</h3>
+        <div class="carrossel-controles">
+          <button class="carrossel-seta" data-dir="-1" aria-label="Ver projetos anteriores">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button class="carrossel-seta" data-dir="1" aria-label="Ver mais projetos">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
         </div>
       </div>
 
-      <div class="tech-card">
-        <i class="fa-brands fa-docker"></i>
-        <h3>Docker</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="50%"></div>
-        </div>
-      </div>
+      <div class="carrossel-track" tabindex="0" aria-label="Carrossel de projetos Front-end">
 
-      <div class="tech-card">
-        <i class="fa-solid fa-network-wired"></i>
-        <h3>Kubernetes</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="45%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/TechStore.png" alt="TechStore">
+          <div class="projeto-card-body">
+            <h4>TechStore</h4>
+            <p>Web loja desenvolvida para demonstrar conhecimento em Front-end.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://tech-storage-psi.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
-      <div class="tech-card">
-        <i class="fa-solid fa-diagram-project"></i>
-        <h3>Rancher</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="40%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/Costum.png" alt="FabCustoms">
+          <div class="projeto-card-body">
+            <h4>FabCustoms</h4>
+            <p>Mini projeto Front-end com visual de loja de customizações.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://ccostum.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
-      <div class="tech-card">
-        <i class="fa-brands fa-ubuntu"></i>
-        <h3>Ubuntu (Linux)</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="45%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/automotivo.png" alt="Detalhamento automotivo">
+          <div class="projeto-card-body">
+            <h4>Detalhamento Automotivo</h4>
+            <p>Landing page criada para demonstrar domínio em desenvolvimento web.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://premium-auto-detailing.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
-      <div class="tech-card">
-        <i class="fa-brands fa-aws"></i>
-        <h3>AWS</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="29%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/Ranchos burger.png" alt="Rancho's Burger">
+          <div class="projeto-card-body">
+            <h4>Rancho's Burger</h4>
+            <p>Cardápio web, demonstração de solução para restaurantes.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://cardapio-alpha-seven.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
-      <div class="tech-card">
-        <i class="fa-brands fa-microsoft"></i>
-        <h3>Azure</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="29%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/Mario.png" alt="Mario game web">
+          <div class="projeto-card-body">
+            <h4>Mario Game Web</h4>
+            <p>Recurso didático criado para as aulas de Desenvolvimento Web do 2º ano do Ensino Médio.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://mario-game-web.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
-      <div class="tech-card">
-        <i class="fa-solid fa-ellipsis"></i>
-        <h3>Outros</h3>
-        <div class="barra">
-          <div class="progresso" data-nivel="100%"></div>
+        <div class="projeto-card projeto-card--poster">
+          <img src="./images/nike by ariel.png" alt="Landing page Nike by Ariel">
+          <div class="projeto-card-body">
+            <h4>Nike by Ariel</h4>
+            <p>Landing page inspirada em uma das marcas mais reconhecidas do mundo.</p>
+            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <a href="https://nike-by-ariel.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
         </div>
-      </div>
 
+      </div>
+    </div>
+
+    <div class="projetos-categoria">
+      <h3 class="categoria-titulo">Automações & Ferramentas</h3>
+      <div class="projetos-grid">
+
+        <div class="projeto-card">
+          <img src="./images/atm.png" alt="Automação de dados">
+          <div class="projeto-card-body">
+            <h4>Automação</h4>
+            <p>Automação para preenchimento e manipulação de dados em formulários, planilhas e outros processos.</p>
+            <div class="mini-techs"><span>Python</span><span>OpenPyXL</span></div>
+            <a href="https://github.com/ArielR0/ATM_Python" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="projeto-card">
+          <img src="./images/ilus.png" alt="Bot de Contabilidade">
+          <div class="projeto-card-body">
+            <h4>Bot de Contabilidade</h4>
+            <p>Auxilia no gerenciamento e controle de gastos, integrado ao Telegram.</p>
+            <div class="mini-techs"><span>Python</span><span>Telegram API</span></div>
+            <a href="https://github.com/ArielR0/MeubotContabil" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="projetos-categoria">
+      <h3 class="categoria-titulo">Games</h3>
+      <div class="projetos-grid">
+
+        <div class="projeto-card">
+          <img src="./images/fundo.png" alt="Destroyer Space">
+          <div class="projeto-card-body">
+            <h4>Destroyer Space</h4>
+            <p>Jogo arcade e um dos primeiros projetos em Python — contribuiu diretamente para minha experiência prática com a linguagem e com lógica de programação.</p>
+            <div class="mini-techs"><span>Python</span><span>Pygame</span></div>
+            <a href="https://github.com/ArielR0/Destroyer-space" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+      </div>
     </div>
   </section>
 
+<!-- ================= EXPERIÊNCIA ================= -->
+<section id="experiencia" class="experiencia">
+  <div class="section-head">
+    <p class="eyebrow">// 06 — experiência</p>
+    <h2>Experiência profissional</h2>
+  </div>
 
-  <section id="experiencia" class="Experiencia">
-  <h2>Experiência Profissional</h2>
-
-  <div class="tech-grid">
-
-    <!-- Professor -->
-    <div class="tech-card">
-      <i class="fa-solid fa-chalkboard-user"></i>
-      <h3>Professor de Desenvolvimento</h3>
-      <p>Ministrei aulas de lógica de programação e desenvolvimento de jogos, auxiliando alunos no aprendizado prático.</p>
-      <span class="cargo">Educação / Tecnologia</span>
+  <div class="timeline">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="cargo">Educação / Tecnologia</span>
+        <h3>Professor de Desenvolvimento</h3>
+        <p>Ministrei aulas de lógica de programação e desenvolvimento de jogos, auxiliando alunos no aprendizado prático.</p>
+      </div>
     </div>
 
-    <!-- Dev Autônomo -->
-    <div class="tech-card">
-      <i class="fa-solid fa-laptop-code"></i>
-      <h3>Desenvolvedor Autônomo</h3>
-      <p>Criação de sistemas web, automações, APIs e aplicações desktop para clientes reais.</p>
-      <span class="cargo">Full Stack</span>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="cargo">Full Stack</span>
+        <h3>Desenvolvedor Autônomo</h3>
+        <p>Criação de sistemas web, automações, APIs e aplicações desktop para projetos e clientes reais.</p>
+      </div>
     </div>
 
-    <!-- Suporte Técnico -->
-    <div class="tech-card">
-      <i class="fa-solid fa-headset"></i>
-      <h3>Técnico de Suporte Nível 2</h3>
-      <p>Suporte técnico, manutenção de sistemas, resolução de problemas e apoio a usuários.</p>
-      <span class="cargo">Suporte</span>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="cargo">Suporte</span>
+        <h3>Técnico de Suporte Nível 2</h3>
+        <p>Suporte técnico, manutenção de sistemas, resolução de problemas e apoio direto a usuários.</p>
+      </div>
     </div>
-
   </div>
 </section>
 
-<section id="cursos" class="Cursos">
-  <h2>Formação & Cursos</h2>
+<!-- ================= FORMAÇÃO & CURSOS ================= -->
+<section id="cursos" class="cursos">
+  <div class="section-head">
+    <p class="eyebrow">// 07 — formação & cursos</p>
+    <h2>Formação & cursos</h2>
+  </div>
 
   <div class="cursos-grid">
-
-    <!-- Faculdade -->
     <div class="curso-card destaque">
       <i class="fa-solid fa-graduation-cap"></i>
       <h3>Análise e Desenvolvimento de Sistemas</h3>
@@ -344,171 +529,77 @@
       <span class="status andamento">Cursando</span>
     </div>
 
-    <!-- Python -->
     <div class="curso-card">
       <i class="fa-brands fa-python"></i>
       <h3>Python Avançado</h3>
-      <p>Automação, lógica avançada, criação de sistemas e manipulação de dados pela Udemy.</p>
-          <div class="curso-acoes">
-            <span class="status andamento">Cursando</span>
-            </a>
-         </div>
+      <p>Automação, lógica avançada, criação de sistemas e manipulação de dados.</p>
+      <span class="status andamento">Cursando</span>
     </div>
 
-    <!-- DevOps -->
     <div class="curso-card">
       <i class="fa-solid fa-server"></i>
       <h3>DevOps</h3>
       <p>Versionamento com Git, pipelines, organização de projetos e boas práticas.</p>
-       <div class="curso-acoes">
-            <span class="status concluido">Udemy</span>
-            <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-05bfbddf-ae8d-446e-8259-dbf9269aa2ff.pdf" target="_blank" class="certificado">
-              <i class="fa-solid fa-certificate"></i> Ver certificado
-            </a>
-         </div>
+      <div class="curso-acoes">
+        <span class="status concluido">Udemy</span>
+        <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-05bfbddf-ae8d-446e-8259-dbf9269aa2ff.pdf" target="_blank" rel="noopener noreferrer" class="certificado">
+          <i class="fa-solid fa-certificate"></i> Ver certificado
+        </a>
+      </div>
     </div>
 
-    <!-- Front-end -->
     <div class="curso-card">
       <i class="fa-brands fa-html5"></i>
       <h3>Imersão Front-end</h3>
       <p>HTML, CSS, JavaScript e boas práticas de layout e responsividade.</p>
       <div class="curso-acoes">
-            <span class="status concluido">Alura</span>
-            <a href="https://cursos.alura.com.br/certificate/326f9095-5ddb-4b9e-8b50-45904154f4fb?lang=pt_BR" target="_blank" class="certificado">
-              <i class="fa-solid fa-certificate"></i> Ver certificado
-            </a>
-         </div>
+        <span class="status concluido">Alura</span>
+        <a href="https://cursos.alura.com.br/certificate/326f9095-5ddb-4b9e-8b50-45904154f4fb?lang=pt_BR" target="_blank" rel="noopener noreferrer" class="certificado">
+          <i class="fa-solid fa-certificate"></i> Ver certificado
+        </a>
+      </div>
     </div>
-
   </div>
 </section>
 
-<section id="avaliacoes" class="Avaliacoes">
-  <h2>Avaliações</h2>
-  <p class="avaliacoes-desc">
-    Feedbacks de pessoas que já tiveram contato com meu trabalho.
-  </p>
+<!-- ================= AVALIAÇÕES ================= -->
+<section id="avaliacoes" class="avaliacoes">
+  <div class="section-head">
+    <p class="eyebrow">// 08 — feedbacks</p>
+    <h2>O que dizem sobre meu trabalho</h2>
+  </div>
 
   <div class="avaliacoes-grid">
 
     <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
+      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
       <div class="avaliacao-balao">
-         <span class="avaliacao-nome">Wharlethon Motta</span>
-        <p>
-          Otima qualidade, designe bem moderno e contraste armônico, gostei bastante do trabalho! 
-        </p>
-
+        <span class="avaliacao-nome">Wharlethon Motta</span>
+        <p>Ótima qualidade, design bem moderno e contraste harmônico, gostei bastante do trabalho!</p>
         <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
         </div>
       </div>
     </div>
 
-    <!-- DUPLIQUE PARA MAIS AVALIAÇÕES -->
-    
     <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
+      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
       <div class="avaliacao-balao">
         <span class="avaliacao-nome">Laisa Prado</span>
-        <p>
-         Ambos os sistemas atenderam e superaram o esperado. Temos suporte contínuo excelente e 
-         sempre que necessário temos a assitência no uso. Todas alterações para melhor funcionalidade e 
-         agilidade foram executadas conforme necessidade e com muita rapidez, excelente .
-        </p>
-
+        <p>Ambos os sistemas atenderam e superaram o esperado. Temos suporte contínuo excelente e assistência sempre que necessário. Alterações executadas com muita rapidez.</p>
         <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
         </div>
       </div>
     </div>
 
     <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
+      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
       <div class="avaliacao-balao">
         <span class="avaliacao-nome">Jaqueline Paixão</span>
-        <p>
-         Sobre o sistema, quero te parabenizar pelo trabalho que está desenvolvendo. Dá pra ver o cuidado e a atenção que você tem com cada situação e
-         com as necessidades
-          que a gente vai passando, dando sempre um retorno o mais breve possível. Está ficando muito bom e faz toda a diferença pra nossa lojinha!
-        </p>
-
+        <p>Quero te parabenizar pelo trabalho que está desenvolvendo. Dá pra ver o cuidado e a atenção com cada situação, sempre com retorno rápido. Está fazendo toda a diferença pra nossa lojinha!</p>
         <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-          <i class="fa-solid fa-star"></i>
-      
-        </div>
-      </div>
-    </div>
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
-      <div class="avaliacao-balao">
-        <p>
-          Aguardando..
-        </p>
-
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-      
-        </div>
-      </div>
-    </div>
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
-      <div class="avaliacao-balao">
-        <p>
-          Aguardando..
-        </p>
-
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-   
-        </div>
-      </div>
-    </div>
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo">
-        <i class="fa-solid fa-user"></i>
-      </div>
-
-      <div class="avaliacao-balao">
-        <p>
-         Aguardando..
-        </p>
-
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i>
-  
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
         </div>
       </div>
     </div>
@@ -516,29 +607,60 @@
   </div>
 </section>
 
+<!-- ================= CONTATO ================= -->
+<section id="contato" class="contato">
+  <div class="section-head">
+    <p class="eyebrow">// 09 — contato</p>
+    <h2>Tem uma ideia, projeto ou oportunidade?</h2>
+    <p class="section-sub">Vamos conversar.</p>
+  </div>
 
-<section id="contato" class="Contato">
-  <div class="contato-content">
-    <h2>Contato</h2>
-    <p>Entre em contato comigo! Para projetos ou oportunidades.</p>
+  <div class="contato-grid">
     <form action="https://formspree.io/f/xkgzlboq" method="POST" class="form-contato">
-      <input type="text" name="nome" placeholder="Seu nome" required>
-      <input type="email" name="email" placeholder="Seu e-mail" required>
-      <textarea name="mensagem" rows="5" placeholder="Sua mensagem" required></textarea>
-      <button type="submit" class="btn">Enviar</button>
+      <label for="nome">Nome</label>
+      <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+      <label for="email">E-mail</label>
+      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+
+      <label for="mensagem">Mensagem</label>
+      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte um pouco sobre o projeto ou oportunidade" required></textarea>
+
+      <button type="submit" class="btn btn-primary">Enviar mensagem</button>
     </form>
 
-    <div class="redes-sociais">
-      <a href="mailto:ariel.contactwork@gmail.com" target="_blank"><i class="fa-brands fa-google"></i> Email</a>
-      <a href="https://github.com/ArielR0" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
-      <a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+    <div class="contato-info">
+      <a href="mailto:ariel.contactwork@gmail.com" class="contato-link">
+        <i class="fa-solid fa-envelope"></i>
+        <span>ariel.contactwork@gmail.com</span>
+      </a>
+      <a href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer" class="contato-link">
+        <i class="fa-brands fa-github"></i>
+        <span>github.com/ArielR0</span>
+      </a>
+      <a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank" rel="noopener noreferrer" class="contato-link">
+        <i class="fa-brands fa-linkedin"></i>
+        <span>LinkedIn</span>
+      </a>
     </div>
   </div>
 </section>
 
+<!-- ================= FOOTER ================= -->
+<footer class="rodape">
+  <p class="rodape-nome">Ariel Rodrigues <span>— Desenvolvedor Full Stack</span></p>
+  <div class="rodape-social">
+    <a href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    <a href="mailto:ariel.contactwork@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+  </div>
+  <p class="rodape-copy">&copy; <span id="ano"></span> Ariel Rodrigues. Todos os direitos reservados.</p>
+</footer>
 
+<button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
 
-
-<script src="/script.js"></script>
+<script src="./script.js"></script>
 </body>
 </html>
