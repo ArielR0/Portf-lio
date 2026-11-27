@@ -1,666 +1,202 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ariel Rodrigues — Desenvolvedor Full Stack</title>
-<meta name="description" content="Portfólio de Ariel Rodrigues, Desenvolvedor Full Stack. Sistemas, APIs, automações e aplicações em tempo real com Python, Flask e JavaScript.">
-<meta name="keywords" content="Desenvolvedor Full Stack, Portfólio, HTML, CSS, JavaScript, Python, Flask, APIs">
-<meta name="author" content="Ariel Rodrigues">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-<link rel="stylesheet" href="./styles/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d12">
+  <meta name="description" content="Portfólio de Ariel Rodrigues, desenvolvedor Full Stack. Sistemas web, APIs, automações e IA local.">
+  <title>Ariel Rodrigues — Desenvolvedor Full Stack</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="topo">
+    <a class="identity" href="#topo" aria-label="Ariel Rodrigues, início"><span class="identity-mark">AR</span><span class="identity-name">ARIEL RODRIGUES<small>DESENVOLVEDOR FULL STACK</small></span></a>
+    <nav class="main-nav" id="navLinks" aria-label="Navegação principal"><a href="#terminal">Console</a><a href="#neural">IA & NeuralMind</a><a href="#projetos">Projetos</a><a href="#stack">Stack</a></nav>
+    <div class="header-tools"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Ativar modo claro" title="Alternar modo claro/escuro"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-label">MODO CLARO</span></button><a class="header-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu"><span></span><span></span></button></div>
+  </header>
 
-<a href="#home" class="skip-link">Pular para o conteúdo</a>
-
-<!-- ================= HEADER / NAVBAR ================= -->
-<header class="navbar" id="navbar">
-  <div class="navbar-inner">
-    <a href="#home" class="logo">Ariel<span>.dev</span></a>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" class="nav-link active">Início</a>
-      <a href="#sobre" class="nav-link">Sobre</a>
-      <a href="#stack" class="nav-link">Stack</a>
-      <a href="#projetos-destaque" class="nav-link">Projetos</a>
-      <a href="#experiencia" class="nav-link">Experiência</a>
-      <a href="#cursos" class="nav-link">Formação</a>
-      <a href="#avaliacoes" class="nav-link">Feedbacks</a>
-      <a href="#contato" class="nav-link">Contato</a>
-    </nav>
-
-    <a href="#contato" class="btn btn-sm nav-cta">Vamos conversar</a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
-
-<!-- ================= HOME ================= -->
-<section id="home" class="hero">
-  <div class="hero-inner">
-    <div class="hero-text">
-      <p class="eyebrow">// 01 — início</p>
-      <h1>Olá, eu sou <span class="highlight">Ariel Rodrigues</span></h1>
-      <p class="hero-role">Desenvolvedor Full Stack</p>
-      <p class="hero-desc">
-        Desenvolvo aplicações e sistemas unindo Front-end, Back-end e dados —
-        de APIs e automações a interfaces em tempo real — transformando
-        problemas reais em software funcional.
-      </p>
-
-      <div class="hero-tags">
-        <span class="tag">Python</span>
-        <span class="tag">Flask</span>
-        <span class="tag">JavaScript</span>
-        <span class="tag">APIs REST</span>
-        <span class="tag">WebSockets</span>
+  <main id="conteudo">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> SÃO PAULO, BR <span class="sep">/</span> SOFTWARE & SISTEMAS</p>
+        <h1 id="hero-title">Código que resolve.<br><span>Sistemas que conectam.</span></h1>
+        <p class="hero-description">Sou Ariel, desenvolvedor Full Stack. Trabalho com aplicações web, APIs e sistemas em Python.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-facts"><div><strong>Full Stack</strong><span>WEB & BACK-END</span></div><div><strong>Python · Flask</strong><span>STACK PRINCIPAL</span></div><div><strong>Projetos em uso</strong><span>SISTEMAS REAIS</span></div></div>
       </div>
-
-      <div class="hero-cta">
-        <a href="#projetos-destaque" class="btn btn-primary">Ver projetos</a>
-        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+      <div class="hero-visual">
+        <div class="hero-character"><img src="./images/ariel-personagem.png" alt="Retrato ilustrado de Ariel" fetchpriority="high"><span class="character-tag">ARIEL / DEV_01</span></div>
+        <figure class="hero-project-preview"><div class="hero-visual-top"><span>PROJETO EM FOCO</span><span>01 / NEURALMIND</span></div><div class="hero-screen"><img src="./images/neuralmind.png" alt="Interface do projeto NeuralMind"><div class="screen-badge"><span class="screen-dot"></span> LOCAL AI / PROJECT</div></div><figcaption class="hero-visual-bottom"><span>IA LOCAL · NÓS DISTRIBUÍDOS</span><span>PY / FLASK</span></figcaption></figure>
       </div>
-    </div>
+      <div class="hero-index"><span>01</span><span class="index-rule"></span><span>PORTFÓLIO TÉCNICO · 2026</span></div>
+    </section>
 
-    <div class="hero-visual">
-      <div class="hero-status">
-        <span class="status-dot"></span> Disponível para novos projetos
+    <section class="terminal-section section-wrap" id="terminal" aria-labelledby="terminal-title">
+      <div class="section-heading section-heading--small"><div><p class="eyebrow">02 / ACESSO RÁPIDO</p><h2 id="terminal-title">Um console para navegar.</h2></div><p class="section-intro">Digite whoami, stack, projects ou contact.</p></div>
+      <div class="terminal-window">
+        <div class="terminal-titlebar"><div class="window-controls"><i></i><i></i><i></i></div><span>ariel@portfolio: ~/dev</span><button id="terminalClear" type="button">limpar</button></div>
+        <div class="terminal-commands"><span>COMANDOS</span><button data-command="whoami">whoami</button><button data-command="stack">stack</button><button data-command="projects">projects</button><button data-command="neuralmind">neuralmind</button><button data-command="contact">contact</button></div>
+        <div class="terminal-output" id="terminalOutput" role="log" aria-live="polite" aria-relevant="additions text"><div class="terminal-line"><span class="prompt">›</span> <span class="command-text">whoami</span></div><div class="terminal-result"><strong>Ariel Rodrigues</strong> — Desenvolvedor Full Stack.<br>Python, aplicações web e APIs.</div></div>
+        <form class="terminal-input-row" id="terminalForm"><label for="terminalInput"><span>›</span></label><input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="Digite um comando (help, stack, projects...)" aria-label="Comando do console"><button type="submit">EXECUTAR</button></form>
       </div>
-      <div class="imagem">
-        <img src="./images/templat_dev_Ariel.png" alt="Foto de Ariel Rodrigues, Desenvolvedor Full Stack">
-      </div>
-    </div>
-  </div>
+    </section>
 
-  <a href="#sobre" class="scroll-cue" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></a>
-</section>
-
-<!-- ================= SOBRE ================= -->
-<section id="sobre" class="sobre">
-  <div class="section-head">
-    <p class="eyebrow">// 02 — sobre mim</p>
-    <h2>Trajetória & atuação</h2>
-  </div>
-
-  <div class="sobre-grid">
-    <div class="sobre-text">
-      <p>
-        Sou estudante de Análise e Desenvolvimento de Sistemas, atualmente no
-        5º semestre, e construo projetos que vão do Front-end ao Back-end:
-        sistemas de gestão, automações, APIs e aplicações com comunicação em
-        tempo real.
-      </p>
-      <p>
-        Também tenho experiência prática com suporte técnico — diagnosticar e
-        resolver problemas em sistemas no dia a dia — o que trouxe para o
-        desenvolvimento um olhar mais atento a estabilidade, usabilidade e
-        necessidades reais de quem usa o que eu construo.
-      </p>
-      <p>
-        Busco evolução constante como desenvolvedor Full Stack, aprofundando
-        tanto a criação de interfaces quanto a arquitetura por trás delas.
-      </p>
-    </div>
-
-    <div class="sobre-areas">
-      <div class="area-card">
-        <i class="fa-solid fa-code"></i>
-        <h3>Desenvolvimento Web</h3>
-      </div>
-      <div class="area-card">
-        <i class="fa-solid fa-layer-group"></i>
-        <h3>Sistemas Full Stack</h3>
-      </div>
-      <div class="area-card">
-        <i class="fa-solid fa-plug"></i>
-        <h3>APIs & Back-end</h3>
-      </div>
-      <div class="area-card">
-        <i class="fa-solid fa-gears"></i>
-        <h3>Automações</h3>
-      </div>
-      <div class="area-card">
-        <i class="fa-solid fa-database"></i>
-        <h3>Banco de Dados</h3>
-      </div>
-      <div class="area-card">
-        <i class="fa-solid fa-bolt"></i>
-        <h3>Aplicações em tempo real</h3>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= STACK TÉCNICA ================= -->
-<section id="stack" class="stack">
-  <div class="section-head">
-    <p class="eyebrow">// 03 — stack técnica</p>
-    <h2>Tecnologias que utilizo</h2>
-    <p class="section-sub">Ferramentas que uso de verdade na hora de tirar um projeto do papel.</p>
-  </div>
-
-  <div class="stack-grid">
-
-    <div class="stack-col">
-      <div class="stack-col-head">
-        <i class="fa-solid fa-display"></i>
-        <div>
-          <h3>Front-end</h3>
-          <p>Interfaces e experiência do usuário</p>
+    <section class="neural-section section-wrap" id="neural" aria-labelledby="neural-title">
+      <div class="section-heading"><div><p class="eyebrow">03 / INTELIGÊNCIA ARTIFICIAL</p><h2 id="neural-title">NeuralMind<span class="heading-dot">.</span></h2></div><p class="section-intro">IA local com Ollama e uma arquitetura distribuída de nós coordenados por um núcleo central.</p></div>
+      <div class="neural-layout">
+        <div class="neural-stage" id="neuralStage">
+          <canvas id="neuralCanvas" aria-label="Visualização 3D interativa de uma rede neural conceitual"></canvas>
+          <div class="stage-overlay stage-overlay--top"><span>NEURAL NETWORK / CONCEPT VIEW</span><span class="live-state"><i></i> INTERACTIVE</span></div>
+          <div class="ai-mark" aria-hidden="true"><span>AI</span><small>CORE</small></div>
+          <div class="layer-labels"><span>ENTRADA</span><i></i><span>FILTRO</span><i></i><span>MESTRE</span><i></i><span>SAÍDA</span></div>
+          <div class="stage-overlay stage-overlay--bottom"><span>ARRASTE PARA GIRAR · CLIQUE NOS NÓS PARA EXPLORAR</span><span>THREE.JS / 3D</span></div>
+          <div class="neural-controls"><button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true">PAUSAR GIRO</button><button class="motion-toggle" id="simulationToggle" type="button" aria-pressed="true">PAUSAR FLUXO</button></div>
+          <div class="webgl-fallback" id="webglFallback" hidden>Visualização 3D indisponível neste navegador.</div>
         </div>
+        <aside class="neural-info">
+          <div class="neural-info-header"><span class="section-number">PROJECT / 01</span><span class="privacy-tag">LOCAL</span></div>
+          <h3>Uma rede que pensa em conjunto.</h3>
+          <p>Projeto experimental de inteligência artificial local. O Ollama executa o modelo; o Mestre Neural coordena a troca de informações entre os Nós Neurais conectados.</p>
+          <div class="neural-points"><div><span class="point-symbol">01</span><div><b>Modelo local</b><small>Execução com Ollama</small></div></div><div><span class="point-symbol">02</span><div><b>Arquitetura distribuída</b><small>Nós conectados ao mestre</small></div></div><div><span class="point-symbol">03</span><div><b>Eventos em tempo real</b><small>Comunicação via WebSockets</small></div></div></div>
+          <div class="neural-tech"><span>PYTHON</span><span>FLASK</span><span>OLLAMA</span><span>SOCKET.IO</span><span>SQLITE</span></div>
+          <div class="filter-legend"><span><i class="filter-accepted"></i>SINAL ACEITO</span><span><i class="filter-blocked"></i>SINAL FILTRADO</span></div>
+          <div class="node-readout" id="nodeReadout"><span>NÓ SELECIONADO</span><b id="nodeName">CORE / MESTRE NEURAL</b><small id="nodeDescription">Arraste a rede e selecione um nó para explorar.</small></div>
+        </aside>
       </div>
-      <div class="stack-chips">
-        <span class="stack-chip"><i class="fa-brands fa-html5"></i> HTML</span>
-        <span class="stack-chip"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-        <span class="stack-chip"><i class="fa-brands fa-js"></i> JavaScript</span>
-      </div>
-    </div>
+      <p class="neural-caption">FLUXO DEMONSTRATIVO · PROCESSAMENTO LOCAL COM OLLAMA</p>
+    </section>
 
-    <div class="stack-col">
-      <div class="stack-col-head">
-        <i class="fa-solid fa-server"></i>
-        <div>
-          <h3>Back-end</h3>
-          <p>Lógica, dados e comunicação em tempo real</p>
+    <section class="tech-section section-wrap" id="stack" aria-labelledby="tech-title">
+      <div class="section-heading"><div><p class="eyebrow">04 / TECNOLOGIAS</p><h2 id="tech-title">Minha stack.</h2></div><p class="section-intro">Python, Flask, JavaScript e as ferramentas que uso nos projetos.</p></div>
+      <div class="tech-layout">
+        <div class="tech-groups" id="techCubes">
+          <section class="tech-group" aria-labelledby="tech-interface-title">
+            <div class="tech-group-heading"><h3 id="tech-interface-title">Interface e integração</h3><span>03 FERRAMENTAS</span></div>
+            <div class="tech-group-grid">
+              <button class="tech-cube" style="--tech:#f7df1e" data-name="JavaScript" data-role="Interações no navegador e comportamento das aplicações web." aria-label="JavaScript: ver descrição"><span class="cube-icon cube-js">JS</span><b>JavaScript</b><small>FRONT-END</small></button>
+              <button class="tech-cube" style="--tech:#3178c6" data-name="HTML & CSS" data-role="Estrutura, layout responsivo e apresentação das interfaces." aria-label="HTML e CSS: ver descrição"><span class="cube-icon cube-html">&lt;/&gt;</span><b>HTML &amp; CSS</b><small>INTERFACE</small></button>
+              <button class="tech-cube" style="--tech:#7aa2f7" data-name="APIs REST" data-role="Integração entre interfaces, serviços e aplicações multiplataforma." aria-label="APIs REST: ver descrição"><span class="cube-icon cube-letter">API</span><b>APIs REST</b><small>INTEGRAÇÃO</small></button>
+            </div>
+          </section>
+
+          <section class="tech-group" aria-labelledby="tech-backend-title">
+            <div class="tech-group-heading"><h3 id="tech-backend-title">Back-end e IA</h3><span>05 FERRAMENTAS</span></div>
+            <div class="tech-group-grid">
+              <button class="tech-cube" style="--tech:#3776ab" data-name="Python" data-role="Linguagem que uso em back-end, APIs, automações e IA." aria-label="Python: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy"></span><b>Python</b><small>LINGUAGEM</small></button>
+              <button class="tech-cube" style="--tech:#5a45ff" data-name="Flask" data-role="Framework Python usado para aplicações web e serviços." aria-label="Flask: ver descrição"><span class="cube-icon cube-letter">F</span><b>Flask</b><small>WEB / API</small></button>
+              <button class="tech-cube" style="--tech:#478cbf" data-name="Ollama" data-role="Execução local de modelos de linguagem no NeuralMind." aria-label="Ollama: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/ollama/ffffff" alt="" loading="lazy"></span><b>Ollama</b><small>IA LOCAL</small></button>
+              <button class="tech-cube" style="--tech:#5a45ff" data-name="Flask-SocketIO" data-role="Eventos em tempo real entre o servidor Flask e a interface." aria-label="Flask-SocketIO: ver descrição"><span class="cube-icon cube-letter">SIO</span><b>Flask-SocketIO</b><small>TEMPO REAL</small></button>
+              <button class="tech-cube" style="--tech:#42b8d5" data-name="WebSockets" data-role="Comunicação bidirecional para recursos em tempo real." aria-label="WebSockets: ver descrição"><span class="cube-icon cube-letter">WS</span><b>WebSockets</b><small>COMUNICAÇÃO</small></button>
+            </div>
+          </section>
+
+          <section class="tech-group" aria-labelledby="tech-data-title">
+            <div class="tech-group-heading"><h3 id="tech-data-title">Dados</h3><span>04 FERRAMENTAS</span></div>
+            <div class="tech-group-grid">
+              <button class="tech-cube" style="--tech:#336791" data-name="PostgreSQL" data-role="Banco relacional para os dados de aplicações e sistemas de gestão." aria-label="PostgreSQL: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="" loading="lazy"></span><b>PostgreSQL</b><small>BANCO RELACIONAL</small></button>
+              <button class="tech-cube" style="--tech:#003b57" data-name="SQLite" data-role="Banco de dados leve para aplicações e protótipos." aria-label="SQLite: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/sqlite/003B57" alt="" loading="lazy"></span><b>SQLite</b><small>BANCO LOCAL</small></button>
+              <button class="tech-cube" style="--tech:#dc382d" data-name="Redis" data-role="Armazenamento em memória para dados de aplicação." aria-label="Redis: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/redis/DC382D" alt="" loading="lazy"></span><b>Redis</b><small>MEMÓRIA</small></button>
+              <button class="tech-cube" style="--tech:#3ecf8e" data-name="Supabase" data-role="Banco de dados e autenticação usados no ChagaStudents." aria-label="Supabase: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" alt="" loading="lazy"></span><b>Supabase</b><small>DADOS / AUTH</small></button>
+            </div>
+          </section>
+
+          <section class="tech-group" aria-labelledby="tech-environment-title">
+            <div class="tech-group-heading"><h3 id="tech-environment-title">Ambiente e versionamento</h3><span>03 FERRAMENTAS</span></div>
+            <div class="tech-group-grid">
+              <button class="tech-cube" style="--tech:#2496ed" data-name="Docker" data-role="Empacotamento e execução de serviços em ambientes consistentes." aria-label="Docker: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="" loading="lazy"></span><b>Docker</b><small>CONTÊINERES</small></button>
+              <button class="tech-cube" style="--tech:#e95420" data-name="Linux" data-role="Ambiente de trabalho e administração de sistemas." aria-label="Linux: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/linux/FCC624" alt="" loading="lazy"></span><b>Linux</b><small>SISTEMA</small></button>
+              <button class="tech-cube" style="--tech:#f05032" data-name="Git & GitHub" data-role="Histórico de alterações e colaboração no código-fonte." aria-label="Git e GitHub: ver descrição"><span class="cube-icon"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy"></span><b>Git &amp; GitHub</b><small>VERSIONAMENTO</small></button>
+            </div>
+          </section>
+
+          <section class="tech-group" aria-labelledby="tech-apps-title">
+            <div class="tech-group-heading"><h3 id="tech-apps-title">Aplicações e automação</h3><span>04 FERRAMENTAS</span></div>
+            <div class="tech-group-grid">
+              <button class="tech-cube" style="--tech:#7f52ff" data-name="Kivy" data-role="Framework Python para aplicações multiplataforma." aria-label="Kivy: ver descrição"><span class="cube-icon cube-letter">KV</span><b>Kivy</b><small>MULTIPLATAFORMA</small></button>
+              <button class="tech-cube" style="--tech:#3b82f6" data-name="Tkinter" data-role="Interfaces gráficas para ferramentas desktop em Python." aria-label="Tkinter: ver descrição"><span class="cube-icon cube-letter">Tk</span><b>Tkinter</b><small>DESKTOP</small></button>
+              <button class="tech-cube" style="--tech:#f4b400" data-name="Pygame" data-role="Biblioteca Python usada em jogos e projetos didáticos." aria-label="Pygame: ver descrição"><span class="cube-icon cube-letter">PG</span><b>Pygame</b><small>JOGOS</small></button>
+              <button class="tech-cube" style="--tech:#217346" data-name="OpenPyXL" data-role="Leitura e geração de planilhas Excel em automações." aria-label="OpenPyXL: ver descrição"><span class="cube-icon cube-letter">XL</span><b>OpenPyXL</b><small>AUTOMAÇÃO</small></button>
+            </div>
+          </section>
         </div>
+        <aside class="tech-detail" aria-live="polite"><span class="detail-kicker">TECH / <span id="techCounter">01</span></span><div class="detail-mark" id="detailMark">JS</div><h3 id="techName">JavaScript</h3><p id="techDescription">Interações no navegador e comportamento das aplicações web.</p><div class="detail-rule"></div><span class="detail-hint">SELECIONE UM BLOCO</span></aside>
       </div>
-      <div class="stack-chips">
-        <span class="stack-chip"><i class="fa-brands fa-python"></i> Python</span>
-        <span class="stack-chip"><i class="fa-solid fa-flask"></i> Flask</span>
-        <span class="stack-chip"><i class="fa-solid fa-plug"></i> APIs REST</span>
-        <span class="stack-chip"><i class="fa-solid fa-bolt"></i> Flask-SocketIO</span>
-        <span class="stack-chip"><i class="fa-solid fa-tower-broadcast"></i> WebSockets</span>
-      </div>
-    </div>
+    </section>
+    <section class="projects section-wrap" id="projetos" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">05 / PROJETOS</p><h2 id="projects-title">Projetos que saíram do código.</h2></div><p class="section-intro">Aplicações, integrações e automações que desenvolvi.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-card--system"><div class="project-image"><img src="./images/syschaga.png" alt="Painel do SysChaga" loading="lazy"><span>EM USO REAL</span></div><div class="project-card-meta"><span>SISTEMA DE GESTÃO</span><span>01</span></div><h3>SysChaga</h3><p>Gestão de vendas, painel administrativo e geração de códigos de barras para operação de mercado.</p><div class="project-stack"><span>PYTHON</span><span>FLASK</span><span>POSTGRESQL</span></div></article>
+        <article class="project-card project-card--system"><div class="project-image"><img src="./images/chagaadm.png" alt="Aplicação ChagaAdmin" loading="lazy"><span>MULTIPLATAFORMA</span></div><div class="project-card-meta"><span>GESTÃO DE ESTOQUE</span><span>02</span></div><h3>ChagaAdmin</h3><p>Aplicações para Windows, Android e Web conectadas por APIs.</p><div class="project-stack"><span>APIs</span><span>PYTHON</span><span>ANDROID</span></div><a class="project-link" href="https://github.com/ArielR0/ChagaStore_admin" target="_blank" rel="noopener noreferrer">VER NO GITHUB ↗</a></article>
+        <article class="project-card project-card--system"><div class="project-image"><img src="./images/EcoTI.png" alt="Página do projeto EcoTI" loading="lazy"><span>WEB</span></div><div class="project-card-meta"><span>TECNOLOGIA & IMPACTO</span><span>03</span></div><h3>EcoTI</h3><p>Site de conscientização sobre descarte responsável de equipamentos eletrônicos.</p><div class="project-stack"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div><a class="project-link" href="https://eco-ti.vercel.app/" target="_blank" rel="noopener noreferrer">ABRIR PROJETO ↗</a></article>
+        <article class="project-card project-card--system"><div class="project-image"><img src="./images/chagaflask.png" alt="Interface do sistema ChagaFlask" loading="lazy"><span>WEB APP</span></div><div class="project-card-meta"><span>CONTROLE DE ESTOQUE</span><span>04</span></div><h3>ChagaFlask</h3><p>Aplicação para cadastro, atualização e gerenciamento de produtos.</p><div class="project-stack"><span>PYTHON</span><span>FLASK</span></div></article>
+       <div class="project-feature-pair">
 
-    <div class="stack-col">
-      <div class="stack-col-head">
-        <i class="fa-solid fa-database"></i>
-        <div>
-          <h3>Banco de Dados</h3>
-          <p>Modelagem e persistência de dados</p>
+      <article class="project-card project-card--slot">
+        <div class="project-slot">
+          <img
+            src="./images/chagastudens.png"
+            alt="Tela do ChagaStudents"
+            loading="lazy"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"
+          >
         </div>
-      </div>
-      <div class="stack-chips">
-        <span class="stack-chip"><i class="fa-solid fa-database"></i> PostgreSQL</span>
-        <span class="stack-chip"><i class="fa-solid fa-layer-group"></i> SQLite</span>
-      </div>
-    </div>
+        <div class="project-card-meta"><span>PORTAL DE FORMAÇÃO</span><span>05</span></div>
+        <h3>ChagaStudents</h3>
+        <p>Aulas, trilhas, avisos e acompanhamento para alunos e tutores.</p>
+        <div class="project-stack"><span>PYTHON</span><span>FLASK</span><span>SUPABASE</span></div>
+      </article>
 
-    <div class="stack-col">
-      <div class="stack-col-head">
-        <i class="fa-solid fa-toolbox"></i>
-        <div>
-          <h3>Ferramentas</h3>
-          <p>Versionamento, ambiente e apps desktop</p>
+      <a class="project-card project-card--slot project-card--rua" href="https://streetrua4.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Rua04 em uma nova aba">
+        <div class="project-slot">
+          <img
+            src="./images/Rua04.png"
+            alt="Página do projeto Rua04"
+            loading="lazy"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"
+          >
+          <i>↗</i>
         </div>
-      </div>
-      <div class="stack-chips">
-        <span class="stack-chip"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-        <span class="stack-chip"><i class="fa-brands fa-docker"></i> Docker</span>
-        <span class="stack-chip"><i class="fa-brands fa-linux"></i> Linux / Ubuntu</span>
-        <span class="stack-chip"><i class="fa-solid fa-window-restore"></i> Tkinter</span>
-        <span class="stack-chip"><i class="fa-solid fa-mobile-screen"></i> Kivy</span>
-        <span class="stack-chip"><i class="fa-solid fa-gamepad"></i> Pygame</span>
-        <span class="stack-chip"><i class="fa-solid fa-file-excel"></i> OpenPyXL</span>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ================= PROJETOS EM DESTAQUE ================= -->
-<section id="projetos-destaque" class="destaques">
-  <div class="section-head">
-    <p class="eyebrow">// 04 — projetos em destaque</p>
-    <h2>Projetos em destaque</h2>
-    <p class="section-sub">Os projetos que melhor representam o que eu construo.</p>
-  </div>
-
-  <div class="destaques-list">
-
-    <!-- NeuralMind -->
-    <article class="destaque-card destaque-neural">
-      <div class="destaque-visual">
-        <img src="./images/neuralmind.png" alt="Captura de tela do NeuralMind">
-      </div>
-      <div class="destaque-body">
-        <span class="destaque-tag">IA local & distribuída</span>
-        <h3>NeuralMind</h3>
-        <p>
-          IA local construída por mim, com o <strong>Ollama</strong> como
-          modelo base, programada para atuar em rede distribuída: cada
-          participante conectado funciona como um <strong>Nó Neural</strong>,
-          enquanto uma área de controle central — o <strong>Mestre
-          Neural</strong> — coordena o processamento e a comunicação entre
-          eles em tempo real, formando a rede neural distribuída.
-        </p>
-        <p class="destaque-nota">
-          É uma IA real, local e distribuída — não um sistema com consciência: o
-          Mestre Neural e os Nós Neurais formam uma arquitetura de processamento
-          em rede, com fins de estudo e demonstração de conceitos de IA distribuída.
-        </p>
-        <ul class="destaque-highlights">
-          <li>IA local rodando com Ollama, sem depender de serviços externos</li>
-          <li>Arquitetura distribuída: Nós Neurais coordenados por um Mestre Neural</li>
-          <li>Comunicação e processamento em tempo real entre os nós</li>
-          <li>Integração completa entre Front-end e Back-end</li>
-        </ul>
-        <div class="destaque-techs">
-          <span>Ollama</span><span>Python</span><span>Flask</span><span>Flask-SocketIO</span>
-          <span>WebSockets</span><span>SQLite</span><span>JavaScript</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- EcoTI -->
-    <article class="destaque-card destaque-eco">
-      <div class="destaque-visual">
-        <img src="./images/EcoTI.png" alt="Captura de tela do site EcoTI">
-      </div>
-      <div class="destaque-body">
-        <span class="destaque-tag">Tecnologia & sustentabilidade</span>
-        <h3>EcoTI</h3>
-        <p>
-          Projeto que usa tecnologia como ferramenta de conscientização sobre
-          o descarte responsável de lixo eletrônico (e-waste) e o impacto
-          ambiental gerado pelo consumo de tecnologia.
-        </p>
-        <ul class="destaque-highlights">
-          <li>Conscientização sobre descarte responsável de e-waste</li>
-          <li>Tecnologia aplicada a um problema ambiental real</li>
-        </ul>
-        <div class="destaque-techs">
-          <span>HTML</span><span>CSS</span><span>JavaScript</span>
-        </div>
-        <a href="https://eco-ti.vercel.app/" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i> Ver Projeto
-        </a>
-      </div>
-    </article>
-
-    <!-- SysChaga -->
-    <article class="destaque-card">
-      <div class="destaque-visual">
-        <img src="./images/syschaga.png" alt="Painel do sistema SysChaga">
-      </div>
-      <div class="destaque-body">
-        <span class="destaque-tag privado"><i class="fa-solid fa-lock"></i> Projeto privado • Em produção</span>
-        <h3>SysChaga</h3>
-        <p>
-          Sistema de gestão para mercado, com controle de vendas, dashboards
-          administrativos e geração de códigos de barras. Desenvolvido e
-          utilizado em ambiente real, com foco em organização e
-          escalabilidade.
-        </p>
-        <div class="destaque-techs">
-          <span>Python</span><span>Flask</span><span>PostgreSQL</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- ChagaFlask -->
-    <article class="destaque-card">
-      <div class="destaque-visual">
-        <img src="./images/chagaflask.png" alt="Interface do sistema ChagaFlask">
-      </div>
-      <div class="destaque-body">
-        <span class="destaque-tag privado"><i class="fa-solid fa-lock"></i> Projeto privado • Em produção</span>
-        <h3>ChagaFlask</h3>
-        <p>
-          Sistema de controle de estoque construído com Flask, com cadastro,
-          atualização e gerenciamento de produtos — focado em organização,
-          segurança e uso real em produção.
-        </p>
-        <div class="destaque-techs">
-          <span>Python</span><span>Flask</span><span>Back-end</span>
-        </div>
-      </div>
-    </article>
-
-    <!-- ChagaAdmin -->
-    <article class="destaque-card">
-      <div class="destaque-visual">
-        <img src="./images/chagaadm.png" alt="Aplicação ChagaAdmin">
-      </div>
-      <div class="destaque-body">
-        <span class="destaque-tag">Multiplataforma</span>
-        <h3>ChagaAdmin</h3>
-        <p>
-          Gerenciador de estoque com versões Windows, Android e Web,
-          integradas por meio de APIs.
-        </p>
-        <div class="destaque-techs">
-          <span>APIs</span><span>Windows</span><span>Android</span><span>Web</span>
-        </div>
-        <a href="https://github.com/ArielR0/ChagaStore_admin" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
-          <i class="fa-brands fa-github"></i> Ver no GitHub
-        </a>
-      </div>
-    </article>
-
-  </div>
-</section>
-  <!-- ================= TODOS OS PROJETOS ================= -->
-  <section id="projetos" class="projetos">
-    <div class="section-head">
-      <p class="eyebrow">// 05 — todos os projetos</p>
-      <h2>Mais projetos</h2>
-    </div>
-
-    <div class="projetos-categoria">
-      <div class="categoria-head">
-        <h3 class="categoria-titulo">Front-end</h3>
-        <div class="carrossel-controles">
-          <button class="carrossel-seta" data-dir="-1" aria-label="Ver projetos anteriores">
-            <i class="fa-solid fa-chevron-left"></i>
-          </button>
-          <button class="carrossel-seta" data-dir="1" aria-label="Ver mais projetos">
-            <i class="fa-solid fa-chevron-right"></i>
-          </button>
-        </div>
-      </div>
-
-      <div class="carrossel-track" tabindex="0" aria-label="Carrossel de projetos Front-end">
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/TechStore.png" alt="TechStore">
-          <div class="projeto-card-body">
-            <h4>TechStore</h4>
-            <p>Web loja desenvolvida para demonstrar conhecimento em Front-end.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://tech-storage-psi.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/Costum.png" alt="FabCustoms">
-          <div class="projeto-card-body">
-            <h4>FabCustoms</h4>
-            <p>Mini projeto Front-end com visual de loja de customizações.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://ccostum.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/automotivo.png" alt="Detalhamento automotivo">
-          <div class="projeto-card-body">
-            <h4>Detalhamento Automotivo</h4>
-            <p>Landing page criada para demonstrar domínio em desenvolvimento web.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://premium-auto-detailing.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/Ranchos burger.png" alt="Rancho's Burger">
-          <div class="projeto-card-body">
-            <h4>Rancho's Burger</h4>
-            <p>Cardápio web, demonstração de solução para restaurantes.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://cardapio-alpha-seven.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/Mario.png" alt="Mario game web">
-          <div class="projeto-card-body">
-            <h4>Mario Game Web</h4>
-            <p>Recurso didático criado para as aulas de Desenvolvimento Web do 2º ano do Ensino Médio.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://mario-game-web.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card projeto-card--poster">
-          <img src="./images/nike by ariel.png" alt="Landing page Nike by Ariel">
-          <div class="projeto-card-body">
-            <h4>Nike by Ariel</h4>
-            <p>Landing page inspirada em uma das marcas mais reconhecidas do mundo.</p>
-            <div class="mini-techs"><span>HTML</span><span>CSS</span><span>JS</span></div>
-            <a href="https://nike-by-ariel.vercel.app/" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="projetos-categoria">
-      <h3 class="categoria-titulo">Automações & Ferramentas</h3>
-      <div class="projetos-grid">
-
-        <div class="projeto-card">
-          <img src="./images/atm.png" alt="Automação de dados">
-          <div class="projeto-card-body">
-            <h4>Automação</h4>
-            <p>Automação para preenchimento e manipulação de dados em formulários, planilhas e outros processos.</p>
-            <div class="mini-techs"><span>Python</span><span>OpenPyXL</span></div>
-            <a href="https://github.com/ArielR0/ATM_Python" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-        <div class="projeto-card">
-          <img src="./images/ilus.png" alt="Bot de Contabilidade">
-          <div class="projeto-card-body">
-            <h4>Bot de Contabilidade</h4>
-            <p>Auxilia no gerenciamento e controle de gastos, integrado ao Telegram.</p>
-            <div class="mini-techs"><span>Python</span><span>Telegram API</span></div>
-            <a href="https://github.com/ArielR0/MeubotContabil" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-
-    <div class="projetos-categoria">
-      <h3 class="categoria-titulo">Games</h3>
-      <div class="projetos-grid">
-
-        <div class="projeto-card">
-          <img src="./images/fundo.png" alt="Destroyer Space">
-          <div class="projeto-card-body">
-            <h4>Destroyer Space</h4>
-            <p>Jogo arcade e um dos primeiros projetos em Python — contribuiu diretamente para minha experiência prática com a linguagem e com lógica de programação.</p>
-            <div class="mini-techs"><span>Python</span><span>Pygame</span></div>
-            <a href="https://github.com/ArielR0/Destroyer-space" target="_blank" rel="noopener noreferrer">Ver projeto <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-<!-- ================= EXPERIÊNCIA ================= -->
-<section id="experiencia" class="experiencia">
-  <div class="section-head">
-    <p class="eyebrow">// 06 — experiência</p>
-    <h2>Experiência profissional</h2>
-  </div>
-
-  <div class="timeline">
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <span class="cargo">Educação / Tecnologia</span>
-        <h3>Professor de Desenvolvimento</h3>
-        <p>Ministrei aulas de lógica de programação e desenvolvimento de jogos, auxiliando alunos no aprendizado prático.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <span class="cargo">Full Stack</span>
-        <h3>Desenvolvedor Autônomo</h3>
-        <p>Criação de sistemas web, automações, APIs e aplicações desktop para projetos e clientes reais.</p>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-content">
-        <span class="cargo">Suporte</span>
-        <h3>Técnico de Suporte Nível 2</h3>
-        <p>Suporte técnico, manutenção de sistemas, resolução de problemas e apoio direto a usuários.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FORMAÇÃO & CURSOS ================= -->
-<section id="cursos" class="cursos">
-  <div class="section-head">
-    <p class="eyebrow">// 07 — formação & cursos</p>
-    <h2>Formação & cursos</h2>
-  </div>
-
-  <div class="cursos-grid">
-    <div class="curso-card destaque">
-      <i class="fa-solid fa-graduation-cap"></i>
-      <h3>Análise e Desenvolvimento de Sistemas</h3>
-      <p>Formação superior voltada ao desenvolvimento de software, lógica, banco de dados e engenharia de sistemas.</p>
-      <span class="status andamento">Cursando</span>
-    </div>
-
-    <div class="curso-card">
-      <i class="fa-brands fa-python"></i>
-      <h3>Python Avançado</h3>
-      <p>Automação, lógica avançada, criação de sistemas e manipulação de dados.</p>
-      <span class="status andamento">Cursando</span>
-    </div>
-
-    <div class="curso-card">
-      <i class="fa-solid fa-server"></i>
-      <h3>DevOps</h3>
-      <p>Versionamento com Git, pipelines, organização de projetos e boas práticas.</p>
-      <div class="curso-acoes">
-        <span class="status concluido">Udemy</span>
-        <a href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-05bfbddf-ae8d-446e-8259-dbf9269aa2ff.pdf" target="_blank" rel="noopener noreferrer" class="certificado">
-          <i class="fa-solid fa-certificate"></i> Ver certificado
-        </a>
-      </div>
-    </div>
-
-    <div class="curso-card">
-      <i class="fa-brands fa-html5"></i>
-      <h3>Imersão Front-end</h3>
-      <p>HTML, CSS, JavaScript e boas práticas de layout e responsividade.</p>
-      <div class="curso-acoes">
-        <span class="status concluido">Alura</span>
-        <a href="https://cursos.alura.com.br/certificate/326f9095-5ddb-4b9e-8b50-45904154f4fb?lang=pt_BR" target="_blank" rel="noopener noreferrer" class="certificado">
-          <i class="fa-solid fa-certificate"></i> Ver certificado
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= AVALIAÇÕES ================= -->
-<section id="avaliacoes" class="avaliacoes">
-  <div class="section-head">
-    <p class="eyebrow">// 08 — feedbacks</p>
-    <h2>O que dizem sobre meu trabalho</h2>
-  </div>
-
-  <div class="avaliacoes-grid">
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
-      <div class="avaliacao-balao">
-        <span class="avaliacao-nome">Wharlethon Motta</span>
-        <p>Ótima qualidade, design bem moderno e contraste harmônico, gostei bastante do trabalho!</p>
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-        </div>
-      </div>
-    </div>
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
-      <div class="avaliacao-balao">
-        <span class="avaliacao-nome">Laisa Prado</span>
-        <p>Ambos os sistemas atenderam e superaram o esperado. Temos suporte contínuo excelente e assistência sempre que necessário. Alterações executadas com muita rapidez.</p>
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-        </div>
-      </div>
-    </div>
-
-    <div class="avaliacao-card">
-      <div class="avaliacao-topo"><i class="fa-solid fa-user"></i></div>
-      <div class="avaliacao-balao">
-        <span class="avaliacao-nome">Jaqueline Paixão</span>
-        <p>Quero te parabenizar pelo trabalho que está desenvolvendo. Dá pra ver o cuidado e a atenção com cada situação, sempre com retorno rápido. Está fazendo toda a diferença pra nossa lojinha!</p>
-        <div class="avaliacao-estrelas">
-          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ================= CONTATO ================= -->
-<section id="contato" class="contato">
-  <div class="section-head">
-    <p class="eyebrow">// 09 — contato</p>
-    <h2>Tem uma ideia, projeto ou oportunidade?</h2>
-    <p class="section-sub">Vamos conversar.</p>
-  </div>
-
-  <div class="contato-grid">
-    <form action="https://formspree.io/f/xkgzlboq" method="POST" class="form-contato">
-      <label for="nome">Nome</label>
-      <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
-
-      <label for="email">E-mail</label>
-      <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
-
-      <label for="mensagem">Mensagem</label>
-      <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte um pouco sobre o projeto ou oportunidade" required></textarea>
-
-      <button type="submit" class="btn btn-primary">Enviar mensagem</button>
-    </form>
-
-    <div class="contato-info">
-      <a href="mailto:ariel.contactwork@gmail.com" class="contato-link">
-        <i class="fa-solid fa-envelope"></i>
-        <span>ariel.contactwork@gmail.com</span>
-      </a>
-      <a href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer" class="contato-link">
-        <i class="fa-brands fa-github"></i>
-        <span>github.com/ArielR0</span>
-      </a>
-      <a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank" rel="noopener noreferrer" class="contato-link">
-        <i class="fa-brands fa-linkedin"></i>
-        <span>LinkedIn</span>
+        <div class="project-card-meta"><span>EXPERIÊNCIA WEB</span><span>06</span></div>
+        <h3>Rua04</h3>
+        <p>Experiência de marca para uma loja streetwear.</p>
+        <div class="project-stack"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
       </a>
     </div>
-  </div>
-</section>
 
-<!-- ================= FOOTER ================= -->
-<footer class="rodape">
-  <p class="rodape-nome">Ariel Rodrigues <span>— Desenvolvedor Full Stack</span></p>
-  <div class="rodape-social">
-    <a href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-    <a href="mailto:ariel.contactwork@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
-  </div>
-  <p class="rodape-copy">&copy; <span id="ano"></span> Ariel Rodrigues. Todos os direitos reservados.</p>
-</footer>
+      </div>
+      <div class="more-projects" aria-labelledby="more-projects-title">
+        <div class="more-projects-heading"><div><p class="eyebrow">OUTROS TRABALHOS</p><h3 id="more-projects-title">Mais projetos</h3></div><span>09 PROJETOS</span></div>
+        <div class="more-project-grid">
+          <a href="https://tech-storage-psi.vercel.app/" target="_blank" rel="noopener noreferrer"><b>TechStore</b><span>E-commerce · HTML, CSS e JavaScript</span><i>↗</i></a>
+          <a href="https://ccostum.vercel.app/" target="_blank" rel="noopener noreferrer"><b>FabCustoms</b><span>Experiência web · Front-end</span><i>↗</i></a>
+          <a href="https://premium-auto-detailing.vercel.app/" target="_blank" rel="noopener noreferrer"><b>Premium Auto</b><span>Site responsivo · Landing page</span><i>↗</i></a>
+          <a href="https://cardapio-alpha-seven.vercel.app/" target="_blank" rel="noopener noreferrer"><b>Rancho's Burger</b><span>Cardápio web · Interface</span><i>↗</i></a>
+          <a href="https://mario-game-web.vercel.app/" target="_blank" rel="noopener noreferrer"><b>Mario Game Web</b><span>Jogo no navegador · JavaScript</span><i>↗</i></a>
+          <a href="https://nike-by-ariel.vercel.app/" target="_blank" rel="noopener noreferrer"><b>Nike by Ariel</b><span>Landing page · Front-end</span><i>↗</i></a>
+          <a href="https://github.com/ArielR0/ATM_Python" target="_blank" rel="noopener noreferrer"><b>Automação de dados</b><span>Planilhas e dados · Python / OpenPyXL</span><i>↗</i></a>
+          <a href="https://github.com/ArielR0/MeubotContabil" target="_blank" rel="noopener noreferrer"><b>MeuBotContabil</b><span>Bot de contabilidade · Python / Telegram</span><i>↗</i></a>
+          <a href="https://github.com/ArielR0/Destroyer-space" target="_blank" rel="noopener noreferrer"><b>Destroyer Space</b><span>Jogo desktop · Python / Pygame</span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
 
-<button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
-  <i class="fa-solid fa-arrow-up"></i>
-</button>
+    <section class="experience section-wrap" id="experiencia" aria-labelledby="experience-title"><div class="section-heading"><div><p class="eyebrow">06 / TRAJETÓRIA</p><h2 id="experience-title">Tecnologia aplicada<br>no dia a dia.</h2></div><p class="section-intro">Suporte técnico, desenvolvimento e ensino dão contextos diferentes para resolver problemas com software.</p></div><div class="experience-grid"><article><span>ATUAL</span><h3>Técnico de Suporte II</h3><p>Diagnóstico, resolução de problemas e apoio direto a usuários.</p></article><article><span>PROJETOS</span><h3>Desenvolvedor Full Stack</h3><p>Sistemas web, APIs, automações e aplicações desktop.</p></article><article><span>EDUCAÇÃO</span><h3>Professor de Desenvolvimento</h3><p>Lógica de programação e jogos em aulas práticas.</p></article><article><span>FORMAÇÃO</span><h3>Análise e Desenvolvimento de Sistemas</h3><p>Graduação em andamento.</p></article></div></section>
 
-<script src="./script.js"></script>
+    <section class="courses section-wrap" id="cursos" aria-labelledby="courses-title"><div class="section-heading"><div><p class="eyebrow">07 / FORMAÇÃO CONTÍNUA</p><h2 id="courses-title">Estudo em andamento<br>e formação técnica.</h2></div><p class="section-intro">Cursos e estudos que complementam minha experiência prática com desenvolvimento.</p></div><div class="course-grid"><article class="course-card course-card--degree"><span class="course-type">GRADUAÇÃO</span><h3>Análise e Desenvolvimento de Sistemas</h3><p>Formação em desenvolvimento de software, lógica, banco de dados e engenharia de sistemas.</p><span class="course-status">EM ANDAMENTO</span></article><article class="course-card"><span class="course-type">ESTUDO TÉCNICO</span><h3>Python Avançado</h3><p>Automação, lógica avançada, sistemas e manipulação de dados.</p><span class="course-status">EM ANDAMENTO</span></article><article class="course-card"><span class="course-type">UDEMY</span><h3>DevOps</h3><p>Git, pipelines, organização de projetos e práticas de entrega.</p><a class="course-certificate" href="https://udemy-certificate.s3.amazonaws.com/pdf/UC-05bfbddf-ae8d-446e-8259-dbf9269aa2ff.pdf" target="_blank" rel="noopener noreferrer">VER CERTIFICADO ↗</a></article><article class="course-card"><span class="course-type">ALURA</span><h3>Imersão Front-end</h3><p>HTML, CSS, JavaScript, layout e responsividade.</p><a class="course-certificate" href="https://cursos.alura.com.br/certificate/326f9095-5ddb-4b9e-8b50-45904154f4fb?lang=pt_BR" target="_blank" rel="noopener noreferrer">VER CERTIFICADO ↗</a></article></div></section>
+
+    <section class="reviews section-wrap" id="avaliacoes" aria-labelledby="reviews-title"><div class="section-heading"><div><p class="eyebrow">08 / AVALIAÇÕES</p><h2 id="reviews-title">O que dizem do meu trabalho.</h2></div><p class="section-intro">Feedbacks de pessoas que já trabalharam comigo em projetos e sistemas.</p></div><div class="review-grid"><article class="review-card"><div class="review-mark">“</div><blockquote>Ótima qualidade, design bem moderno e contraste harmônico, gostei bastante do trabalho!</blockquote><div class="review-author"><span>WM</span><div><b>Wharlethon Motta</b><small>FEEDBACK DE PROJETO</small></div></div></article><article class="review-card"><div class="review-mark">“</div><blockquote>Ambos os sistemas atenderam e superaram o esperado. Temos suporte contínuo excelente e assistência sempre que necessário. Alterações executadas com muita rapidez.</blockquote><div class="review-author"><span>LP</span><div><b>Laisa Prado</b><small>CLIENTE / SISTEMAS</small></div></div></article><article class="review-card"><div class="review-mark">“</div><blockquote>Quero te parabenizar pelo trabalho que está desenvolvendo. Dá pra ver o cuidado e a atenção com cada situação, sempre com retorno rápido. Está fazendo toda a diferença pra nossa lojinha!</blockquote><div class="review-author"><span>JP</span><div><b>Jaqueline Paixão</b><small>PROJETO EM USO</small></div></div></article></div></section>
+
+    <section class="contact section-wrap" id="contato" aria-labelledby="contact-title"><p class="eyebrow">09 / CONTATO</p><div class="contact-row"><h2 id="contact-title">Vamos construir<br>algo útil.</h2><a class="contact-email" href="mailto:ariel.contactwork@gmail.com">ariel.contactwork@gmail.com <span>↗</span></a></div><div class="contact-links"><span>ARIEL RODRIGUES · DESENVOLVEDOR FULL STACK</span><div><a href="https://github.com/ArielR0" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/ariel-r-136ba1317/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a></div></div></section>
+  </main>
+  <footer class="site-footer"><span>© <span id="ano"></span> ARIEL RODRIGUES</span><a href="#topo">VOLTAR AO TOPO ↑</a><span>SOFTWARE · SISTEMAS · AUTOMAÇÃO</span></footer>
+  <script src="./terminal.js" defer></script>
+  <script src="./script.js" defer></script>
 </body>
 </html>
